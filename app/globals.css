@@ -207,8 +207,8 @@ main { perspective: 1600px; }
 .hero img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; animation: kenburns 22s var(--ease) both; }
 @keyframes kenburns { from { transform: scale(1.14); } to { transform: scale(1); } }
 .hero::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to top, rgba(10, 11, 29, 0.82), rgba(10, 11, 29, 0.12) 55%, rgba(10, 11, 29, 0.28)); }
-.hero-text { position: relative; z-index: 1; padding: 0 clamp(22px, 5vw, 72px) clamp(36px, 7vh, 80px); width: 100%; max-width: 1240px; margin: 0 auto; }
-.hero h1 { font-weight: 200; letter-spacing: -0.03em; margin: 0; max-width: 16ch; animation: rise 1.4s 0.15s var(--ease) both; }
+.hero-text { position: relative; z-index: 1; padding: 0 clamp(22px, 5vw, 72px) clamp(36px, 7vh, 80px); width: 100%; max-width: 1480px; margin: 0 auto; }
+.hero h1 { font-weight: 200; letter-spacing: -0.03em; margin: 0; font-size: clamp(1.4rem, 5.9vw, 5.6rem); animation: rise 1.4s 0.15s var(--ease) both; }
 .hero h1::after { content: ""; display: block; width: 72px; height: 1px; background: var(--accent); margin-top: 28px; animation: draw 1.2s 0.9s var(--ease) both; transform-origin: 0 50%; }
 .hero-sub { font: 500 0.8rem var(--head); letter-spacing: 0.3em; text-transform: uppercase; color: var(--accent); margin: 0 0 16px; animation: rise 1.2s var(--ease) both; }
 @keyframes rise { from { opacity: 0; transform: translateY(46px); filter: blur(8px); } to { opacity: 1; transform: none; filter: none; } }
