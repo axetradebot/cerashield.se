@@ -3,7 +3,18 @@ export type Theme = "dark" | "light" | "white" | "black";
 export type Btn = { label: string; href: string };
 
 export type Block =
-  | { t: "hero"; img?: string; title: string; sub?: string; alt?: string }
+  | {
+      t: "hero";
+      img?: string;
+      title: string;
+      sub?: string;
+      alt?: string;
+      // Shown on phones and tablets only
+      eyebrow?: string;
+      lead?: string;
+      btns?: Btn[];
+      stats?: { value: string; label: string }[];
+    }
   | {
       t: "text";
       theme?: Theme;

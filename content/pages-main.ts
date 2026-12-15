@@ -13,6 +13,17 @@ export const mainPages: Pages = {
         img: "~/3efe9f0d-c09c-419d-a0ae-f78351d516c8/Screenshot+2024-03-05+at+10.39.54.png",
         title: "MARINA SKYDDSLÖSNINGAR",
         alt: "Superyacht speglad i stilla vatten",
+        eyebrow: "Keramiska beläggningar för superyachter",
+        lead: "Premiumskydd för lack, glas och rostfritt stål. Applicerat av branschens mest erfarna team, var i världen din yacht än ligger.",
+        btns: [
+          { label: "Begär offert", href: "/contact" },
+          { label: "Våra tjänster", href: "/services" },
+        ],
+        stats: [
+          { value: "150+", label: "superyachter" },
+          { value: "10+", label: "års erfarenhet" },
+          { value: "ISO", label: "9001 · 14001 · 45001" },
+        ],
       },
       {
         t: "text",

@@ -99,11 +99,32 @@ function BlockView({ b, first }: { b: Block; first: boolean }) {
   switch (b.t) {
     case "hero":
       return (
-        <section className="hero">
+        <section className={`hero ${b.stats || b.btns ? "hero-rich" : ""}`}>
           {b.img && <img src={img(b.img, 2500)} alt={b.alt || ""} />}
           <div className="hero-text">
             {b.sub && <p className="hero-sub">{b.sub}</p>}
+            {b.eyebrow && <p className="hero-eyebrow hero-m">{b.eyebrow}</p>}
             <h1>{b.title}</h1>
+            {b.lead && <p className="hero-lead hero-m">{b.lead}</p>}
+            {b.btns && (
+              <div className="hero-btns hero-m">
+                {b.btns.map((x, i) => (
+                  <A key={i} href={x.href} className={i === 0 ? "btn" : "btn btn-ghost"}>
+                    {x.label}
+                  </A>
+                ))}
+              </div>
+            )}
+            {b.stats && (
+              <dl className="hero-stats hero-m">
+                {b.stats.map((x, i) => (
+                  <div key={i}>
+                    <dt>{x.value}</dt>
+                    <dd>{x.label}</dd>
+                  </div>
+                ))}
+              </dl>
+            )}
           </div>
         </section>
       );
