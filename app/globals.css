@@ -66,14 +66,14 @@ p { margin: 0 0 1.1em; }
 /* Header: floating glass bar */
 .site-header {
   position: sticky; top: 0; z-index: 50; color: #fff; width: 100%;
-  background: rgba(33, 34, 76, 0.94); /* matches the logo artwork */
+  background: #20224b; /* exact background of the logo artwork */
   -webkit-backdrop-filter: blur(18px) saturate(160%);
   backdrop-filter: blur(18px) saturate(160%);
   border-bottom: 1px solid var(--line-dark);
   box-shadow: 0 18px 40px -18px rgba(0, 0, 0, 0.7);
 }
 .header-inner { max-width: 1480px; margin: 0 auto; padding: 14px clamp(22px, 5vw, 72px); display: flex; align-items: center; gap: 28px; }
-.logo-link img { height: 40px; width: auto; }
+.logo-link img { height: 68px; width: auto; margin: -14px 0 -14px -14px; }
 .nav-desktop { flex: 1; }
 .nav-list { list-style: none; display: flex; flex-wrap: wrap; gap: 2px 24px; margin: 0; padding: 0; }
 .nav-list > li { position: relative; }
@@ -304,11 +304,11 @@ main { perspective: 1600px; }
 .card img, .gallery img, .person img, .tile img, .split-img, .img-full { background: linear-gradient(135deg, #2c2e6c, #14153a); }
 
 /* Footer */
-.site-footer { border-top: 1px solid var(--line-dark); position: relative; background: var(--navy); box-shadow: 0 -22px 44px -20px rgba(0, 0, 0, 0.55); color: #fff; padding: clamp(48px, 6vw, 88px) 0 30px; font-size: 0.93rem; }
+.site-footer { border-top: 1px solid var(--line-dark); position: relative; background: #20224b; box-shadow: 0 -22px 44px -20px rgba(0, 0, 0, 0.55); color: #fff; padding: clamp(48px, 6vw, 88px) 0 30px; font-size: 0.93rem; }
 .site-footer a { text-decoration: none; opacity: 0.85; transition: opacity 0.2s; }
 .site-footer a:hover { opacity: 1; }
 .footer-grid { display: grid; grid-template-columns: 1fr 2fr; gap: 48px; }
-.footer-logo { height: 54px; width: auto; margin-bottom: 22px; }
+.footer-logo { height: 96px; width: auto; margin: -14px 0 10px -18px; }
 .site-footer p { margin: 0 0 6px; }
 .social { display: flex; gap: 18px; margin-top: 18px !important; font: 500 11px var(--head); letter-spacing: 0.16em; text-transform: uppercase; }
 .site-footer nav { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 24px; }
