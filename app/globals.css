@@ -73,7 +73,9 @@ p { margin: 0 0 1.1em; }
   box-shadow: 0 18px 40px -18px rgba(0, 0, 0, 0.7);
 }
 .header-inner { max-width: 1680px; margin: 0 auto; padding: 26px clamp(22px, 2.4vw, 64px); display: flex; align-items: center; gap: 36px; }
-.logo-link img { height: 132px; width: auto; margin: -40px -30px -40px -28px; }
+/* The logo file has wide padding: crop it so nothing hangs outside the bar */
+.logo-link { display: block; height: 54px; overflow: hidden; flex: none; }
+.logo-link img { height: 132px; max-width: none; width: auto; margin: -39px -30px 0 -28px; }
 .nav-desktop { flex: 1; }
 .nav-list { list-style: none; display: flex; flex-wrap: nowrap; white-space: nowrap; gap: clamp(20px, 2vw, 34px); margin: 0; padding: 0; }
 .nav-list > li { position: relative; }
@@ -121,7 +123,8 @@ p { margin: 0 0 1.1em; }
   .nav-desktop, .header-actions { display: none; }
   .nav-mobile { display: block; }
   .header-inner { padding: 18px 22px; }
-  .logo-link img { height: 84px; margin: -20px 0 -20px -18px; }
+  .logo-link { height: 42px; }
+  .logo-link img { height: 84px; margin: -21px -18px 0 -18px; }
 }
 
 /* Buttons */
